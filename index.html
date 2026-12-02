@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حكاية للأثاث</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6f0;--surface:#fff;--text:#2b2118;--muted:#6f6254;--gold:#b8863b;--dark:#3a2a1c;--on-gold:#fff;--line:#e8dccb;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#17120d;--surface:#221a13;--text:#f3ebe0;--muted:#b5a592;--gold:#d9a557;--dark:#0f0b07;--on-gold:#1a120a;--line:#3a2d20;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.8}
+.wrap{max-width:900px;margin:auto;padding:0 18px}
+.hero{background:var(--dark);color:#f6ecdd;text-align:center;padding:56px 18px 48px}
+.logo{width:76px;height:76px;margin:0 auto 14px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-size:34px;font-weight:800;color:var(--gold)}
+.hero h1{font-size:2.2rem;font-weight:800;color:#fff}
+.hero p{color:#d9c7ac;margin:6px auto 22px;max-width:520px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:600;background:var(--gold);color:var(--on-gold)}
+.btn.alt{background:transparent;border:1.5px solid var(--gold);color:var(--gold)}
+section{padding:40px 0}
+h2{font-size:1.5rem;font-weight:800;margin-bottom:6px;color:var(--gold)}
+.sub{color:var(--muted);margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 14px;text-align:center}
+.card i{display:block;font-style:normal;font-size:30px;margin-bottom:4px}
+.card b{display:block}
+.card span{color:var(--muted);font-size:.9rem}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.num{display:block;font-size:1.5rem;font-weight:800;direction:ltr;color:var(--text);text-decoration:none;margin:4px 0}
+footer{text-align:center;color:var(--muted);padding:24px 18px 32px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="logo">ح</div>
+  <h1>حكاية للأثاث</h1>
+  <p>كينج العمولة في الشرق الأوسط</p>
+  <div class="btns">
+    <a class="btn" href="tel:+201096883070">اتصل بنا</a>
+    <a class="btn alt" href="https://wa.me/201096883070">واتساب</a>
+    <a class="btn alt" href="https://www.facebook.com/share/19pRvDBmHS/" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>من نحن</h2>
+    <p class="sub">في «حكاية للأثاث» نصنع ونوفّر أثاثًا بجودة عالية وتصاميم تناسب ذوقك وميزانيتك، مع خدمة وتسليم يعتمد عليهما.</p>
+  </section>
+
+  <section>
+    <h2>منتجاتنا</h2>
+    <p class="sub">تفاصيل أكثر وصور الأعمال على صفحتنا في فيسبوك.</p>
+    <div class="grid">
+      <div class="card"><i>🛏️</i><b>غرف نوم</b><span>كلاسيك ومودرن</span></div>
+      <div class="card"><i>🍽️</i><b>غرف سفرة</b><span>تصاميم أنيقة</span></div>
+      <div class="card"><i>🛋️</i><b>أنتريهات وركنات</b><span>راحة وفخامة</span></div>
+      <div class="card"><i>🚪</i><b>غرف أطفال وصالونات</b><span>حسب الطلب</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>لماذا حكاية؟</h2>
+    <div class="grid">
+      <div class="card"><b>جودة خامات</b><span>تدوم سنين</span></div>
+      <div class="card"><b>تفصيل حسب الطلب</b><span>على مقاسك</span></div>
+      <div class="card"><b>أسعار مناسبة</b><span>مباشرة من المصنع</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="contact">
+      <h2>تواصل معنا</h2>
+      <a class="num" href="tel:+201096883070">01096883070</a>
+      <a class="num" href="tel:+201554479227">01554479227</a>
+      <div class="btns" style="margin-top:14px">
+        <a class="btn" href="https://wa.me/201096883070">راسلنا على واتساب</a>
+        <a class="btn alt" href="https://www.facebook.com/share/19pRvDBmHS/" target="_blank" rel="noopener">فيسبوك</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© حكاية للأثاث</footer>
+</body>
+</html>
